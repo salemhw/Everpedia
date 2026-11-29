@@ -1030,5 +1030,88 @@
       }
     ],
     "related": ["aurelia", "morrigan", "thalen", "cova", "ordan", "aisla"]
-  }
+  },
+  {
+  "id": "the-grand-academy",
+  "title": "The Grand Academy",
+  "category": "Organizations and Institutions",
+  "tags": [
+    "education",
+    "institution",
+    "academy",
+    "aurun",
+    "gildenhall",
+    "magic",
+    "science",
+    "research"
+  ],
+  "summary": "A prominent institution of higher education and research located in Gildenhall, Aurun, recognized for its contributions to magical studies and scientific advancement throughout Everwyn.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "The Grand Academy is one of Everwyn's most prestigious institutions of higher education, located in the university town of Gildenhall in [[aurun]]. The institution attracts students, scholars, and researchers from across the Seven Regions.",
+        "The Academy provides education across a broad range of academic and professional disciplines, emphasizing the practical application of knowledge alongside theoretical study. It is particularly recognized for its contributions to magical research and technological advancement."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "The Grand Academy was established to encourage the preservation, development, and exchange of knowledge throughout Everwyn.",
+        "Over time, the institution expanded its academic offerings and research capabilities, establishing itself as a center of intellectual and technological development. Numerous discoveries, inventions, and advancements in contemporary magical theory have been attributed to individuals associated with the Academy."
+      ]
+    },
+    {
+      "heading": "Academic Disciplines",
+      "paragraphs": [
+        "The Grand Academy offers education across several major fields of study:",
+        "Arcane Studies: Magical theory, spellcraft, enchantment, and magical phenomena.",
+        "Natural Sciences: Biology, ecology, chemistry, and astronomy.",
+        "Engineering and Technology: Mechanical design, architecture, artificing, and magical technologies.",
+        "Medicine and Health Sciences: Anatomy, medicinal practices, restorative magic, and public health.",
+        "History and Humanities: History, philosophy, literature, linguistics, and cultural studies.",
+        "Political and Economic Studies: Governance, law, diplomacy, commerce, and economics.",
+        "Martial Studies: Combat theory, defensive techniques, military history, and applied martial disciplines.",
+        "Fine and Performing Arts: Music, theater, visual arts, and creative expression.",
+        "Interdisciplinary study is common, particularly in fields that incorporate both magical and conventional methods."
+      ]
+    },
+    {
+      "heading": "Admissions",
+      "paragraphs": [
+        "The Academy accepts applicants from throughout the Seven Regions, regardless of regional origin or ancestry.",
+        "Admission requirements vary by discipline and may include academic examinations, practical demonstrations, previous educational experience, or evidence of exceptional aptitude. The ability to perform magic is not a general requirement for admission.",
+        "Financial assistance and academic sponsorships are available to qualifying students."
+      ]
+    },
+    {
+      "heading": "Campus and Student Life",
+      "paragraphs": [
+        "The Academy's campus is integrated into Gildenhall, with lecture halls, libraries, research facilities, administrative buildings, and student residences distributed throughout the town.",
+        "Much of Gildenhall's economy and cultural activity is supported by the academic community. Local businesses include bookstores, cafés, taverns, workshops, boarding houses, and establishments specializing in academic and magical supplies.",
+        "Student organizations, academic societies, competitive events, and artistic performances contribute to campus life. Certain academic programs also incorporate fieldwork, internships, expeditions, and practical assignments outside traditional classroom environments.",
+        "The presence of students and scholars from across the Seven Regions has contributed to Gildenhall's cultural diversity."
+      ]
+    },
+    {
+      "heading": "Research and Development",
+      "paragraphs": [
+        "The Academy maintains extensive facilities dedicated to the investigation of magical and natural phenomena. Research conducted through the institution has contributed to advancements in medicine, transportation, communication, engineering, and enchantment.",
+        "Its libraries and archives contain extensive collections of historical, academic, and scientific materials. Access to certain collections and research facilities may be restricted according to academic qualifications and safety regulations."
+      ]
+    },
+    {
+      "heading": "Influence and Reputation",
+      "paragraphs": [
+        "Although located in [[aurun]], the Grand Academy maintains academic and professional relationships with governments, institutions, and commercial organizations throughout Everwyn.",
+        "Its academic qualifications are widely recognized, with graduates frequently pursuing careers in research, education, medicine, government, engineering, and other specialized professions.",
+        "While the Academy is generally associated with intellectual achievement, innovation, and professional opportunity, it has also received criticism concerning academic elitism, institutional bureaucracy, and disparities in access to higher education."
+      ]
+    }
+  ],
+  "related": [
+    "aurun",
+    "everwyn"
+  ]
+}
 ]

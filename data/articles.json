@@ -1221,6 +1221,46 @@
   "summary": "An overview of hazardous wildlife, magical creatures, environmental dangers, and other threats encountered throughout Everwyn.",
   "sections": [
     {
+      "heading": "Travel and Safety Advisory",
+      "paragraphs": [],
+      "advisory": {
+        "title": "General Travel Advisory",
+        "subtitle": "Applicable throughout the Seven Regions of Everwyn",
+        "intro": "Travelers are advised to familiarize themselves with local conditions, regional regulations, and potential hazards before undertaking journeys beyond established settlements.",
+        "sections": [
+          {
+            "heading": "Criminal Activity",
+            "items": [
+              "Exercise caution when traveling along isolated roads and commercial routes.",
+              "Remain aware of reported banditry, piracy, theft, and unauthorized magical activity.",
+              "Consult local authorities regarding recent incidents and known areas of criminal activity.",
+              "Consider employing escorts when transporting valuable goods."
+            ]
+          },
+          {
+            "heading": "Ruins and Abandoned Structures",
+            "items": [
+              "Avoid entering unsurveyed ruins, abandoned mines, and deteriorating structures without adequate preparation.",
+              "Do not activate unidentified magical mechanisms or disturb unfamiliar artifacts.",
+              "Be aware of structural instability, hazardous wildlife, and residual magical activity.",
+              "Observe regional restrictions concerning protected historical sites and restricted properties."
+            ]
+          },
+          {
+            "heading": "General Public Safety",
+            "items": [
+              "Utilize established roads and recognized trade routes whenever possible.",
+              "Carry provisions and equipment appropriate to local environmental conditions.",
+              "Avoid approaching unfamiliar or potentially hostile creatures.",
+              "Inform a reliable individual of intended travel routes and expected arrival dates.",
+              "Report dangerous creatures, unusual magical phenomena, and significant hazards to local authorities."
+            ]
+          }
+        ],
+        "footer": "Travel conditions and applicable regulations vary between regions. Individuals are encouraged to consult local authorities for current information before departure."
+      }
+    },
+    {
       "heading": "Overview",
       "paragraphs": [
         "Everwyn is inhabited by a diverse range of creatures, many of which possess unusual biological characteristics or innate magical abilities. Although most wildlife poses little threat to established settlements, certain creatures present considerable risks to travelers, rural communities, and individuals operating beyond populated areas.",
@@ -1356,46 +1396,6 @@
         "Uncontrolled magical reactions, improperly maintained enchantments, damaged constructs, and residual magical energy may produce hazardous conditions. Such occurrences are particularly associated with abandoned research facilities, historical ruins, and locations containing unusually concentrated magical activity.",
         "The origins and behavior of certain magical creatures remain subjects of scientific and academic inquiry."
       ]
-    },
-    {
-      "heading": "Travel and Safety Advisory",
-      "paragraphs": [],
-      "advisory": {
-        "title": "General Travel Advisory",
-        "subtitle": "Applicable throughout the Seven Regions of Everwyn",
-        "intro": "Travelers are advised to familiarize themselves with local conditions, regional regulations, and potential hazards before undertaking journeys beyond established settlements.",
-        "sections": [
-          {
-            "heading": "Criminal Activity",
-            "items": [
-              "Exercise caution when traveling along isolated roads and commercial routes.",
-              "Remain aware of reported banditry, piracy, theft, and unauthorized magical activity.",
-              "Consult local authorities regarding recent incidents and known areas of criminal activity.",
-              "Consider employing escorts when transporting valuable goods."
-            ]
-          },
-          {
-            "heading": "Ruins and Abandoned Structures",
-            "items": [
-              "Avoid entering unsurveyed ruins, abandoned mines, and deteriorating structures without adequate preparation.",
-              "Do not activate unidentified magical mechanisms or disturb unfamiliar artifacts.",
-              "Be aware of structural instability, hazardous wildlife, and residual magical activity.",
-              "Observe regional restrictions concerning protected historical sites and restricted properties."
-            ]
-          },
-          {
-            "heading": "General Public Safety",
-            "items": [
-              "Utilize established roads and recognized trade routes whenever possible.",
-              "Carry provisions and equipment appropriate to local environmental conditions.",
-              "Avoid approaching unfamiliar or potentially hostile creatures.",
-              "Inform a reliable individual of intended travel routes and expected arrival dates.",
-              "Report dangerous creatures, unusual magical phenomena, and significant hazards to local authorities."
-            ]
-          }
-        ],
-        "footer": "Travel conditions and applicable regulations vary between regions. Individuals are encouraged to consult local authorities for current information before departure."
-      }
     }
   ],
   "related": [

@@ -319,3 +319,16 @@ h2 { font: 400 21px var(--serif); }
     font-size: 24px;
   }
 }
+/* Descriptive Table Alignment */
+
+.article-table tbody td {
+  text-align: left;
+}
+
+.article-table tbody td.very-common,
+.article-table tbody td.common,
+.article-table tbody td.uncommon,
+.article-table tbody td.rare,
+.article-table tbody td.very-rare {
+  text-align: center;
+}

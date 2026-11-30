@@ -1113,5 +1113,92 @@
     "aurun",
     "everwyn"
   ]
+},
+  {
+  "id": "peoples-of-everwyn",
+  "title": "Peoples of Everwyn",
+  "category": "Culture and Society",
+  "tags": [
+    "species",
+    "races",
+    "population",
+    "biology",
+    "demographics",
+    "migration",
+    "culture"
+  ],
+  "summary": "An overview of the sapient species inhabiting Everwyn and their geographical distribution.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "Everwyn is inhabited by numerous sapient species, collectively comprising the populations of the Seven Regions.",
+        "Although certain species maintain historical associations with particular geographical areas, no region is inhabited exclusively by a single species. Contemporary settlements frequently contain populations of diverse ancestry.",
+        "Regional identity is generally determined by nationality, upbringing, and cultural affiliation rather than biological ancestry."
+      ]
+    },
+    {
+      "heading": "Population and Distribution",
+      "paragraphs": [
+        "The following table illustrates the relative prevalence of sapient species throughout the Seven Regions of Everwyn.",
+        "Population distribution is influenced by historical settlement patterns, environmental conditions, economic opportunities, and migration. These classifications represent relative prevalence rather than precise population figures.",
+        "Species with smaller or less extensively documented populations are collectively classified under Other Species. This classification encompasses numerous distinct populations and does not represent a single biological group."
+      ],
+      "table": {
+        "headers": [
+          "Species",
+          "[[argentum]]",
+          "[[aurun]]",
+          "[[cupri]]",
+          "[[galena]]",
+          "[[ferron]]",
+          "[[mercurium]]",
+          "[[plata]]"
+        ],
+        "rows": [
+          ["Human", "Very Common", "Very Common", "Very Common", "Very Common", "Very Common", "Very Common", "Uncommon"],
+          ["Elf", "Common", "Uncommon", "Common", "Very Common", "Rare", "Very Common", "Common"],
+          ["Dwarf", "Common", "Uncommon", "Uncommon", "Uncommon", "Very Common", "Common", "Rare"],
+          ["Halfling", "Very Common", "Uncommon", "Common", "Common", "Rare", "Rare", "Common"],
+          ["Gnome", "Uncommon", "Common", "Uncommon", "Rare", "Uncommon", "Common", "Uncommon"],
+          ["Orc", "Uncommon", "Uncommon", "Rare", "Common", "Common", "Uncommon", "Rare"],
+          ["Dragonborn", "Rare", "Uncommon", "Rare", "Uncommon", "Common", "Rare", "Common"],
+          ["Tiefling", "Uncommon", "Common", "Uncommon", "Rare", "Rare", "Uncommon", "Very Common"],
+          ["Harengon", "Common", "Rare", "Uncommon", "Common", "Rare", "Rare", "Common"],
+          ["Tabaxi", "Rare", "Uncommon", "Common", "Uncommon", "Rare", "Rare", "Very Common"],
+          ["Goblin", "Uncommon", "Uncommon", "Uncommon", "Common", "Uncommon", "Common", "Uncommon"],
+          ["Goliath", "Rare", "Rare", "Rare", "Uncommon", "Very Common", "Common", "Rare"],
+          ["Firbolg", "Uncommon", "Rare", "Uncommon", "Common", "Rare", "Rare", "Common"],
+          ["Aasimar", "Rare", "Rare", "Rare", "Rare", "Uncommon", "Rare", "Rare"],
+          ["Changeling", "Very Rare", "Very Rare", "Very Rare", "Very Rare", "Very Rare", "Very Rare", "Very Rare"],
+          ["Triton", "Rare", "Rare", "Common", "Rare", "Very Rare", "Rare", "Common"],
+          ["Sea Elf", "Rare", "Rare", "Common", "Rare", "Very Rare", "Rare", "Common"],
+          ["Water Genasi", "Rare", "Rare", "Common", "Rare", "Very Rare", "Rare", "Common"],
+          ["Locathah", "Very Rare", "Very Rare", "Common", "Rare", "Very Rare", "Very Rare", "Uncommon"],
+          ["Other Species", "Rare", "Rare", "Uncommon", "Rare", "Rare", "Rare", "Common"]
+        ]
+      }
+    },
+    {
+      "heading": "Migration and Settlement",
+      "paragraphs": [
+        "The establishment of the unified Kingdom of Everwyn during the First Reign facilitated movement between previously separated communities.",
+        "Following the dissolution of the kingdom, continued commerce and diplomatic relations between the Seven Regions contributed to further population movement and cultural exchange.",
+        "Contemporary urban centers, commercial settlements, and academic institutions frequently possess more diverse populations than isolated rural communities."
+      ]
+    }
+  ],
+  "related": [
+    "everwyn",
+    "biomes",
+    "argentum",
+    "aurun",
+    "cupri",
+    "galena",
+    "ferron",
+    "mercurium",
+    "plata",
+    "the-grand-academy"
+  ]
 }
 ]

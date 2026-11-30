@@ -148,7 +148,15 @@
 }
 
   function renderHome() {
-    const featured = state.articles.slice(0, 3);
+    const featuredIds = [
+  "everwyn",
+  "argentum",
+  "the-first-reign"
+];
+
+const featured = featuredIds
+  .map(id => state.byId.get(id))
+  .filter(Boolean);
     $("featured-list").innerHTML = featured.map(article => `
       <div class="article-card">
         <div class="card-category">${escapeHTML(article.category)}</div>

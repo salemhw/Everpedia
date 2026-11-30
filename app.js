@@ -22,6 +22,55 @@
       return article ? articleLink(id) : escapeHTML(id);
     });
   }
+  function renderTable(table) {
+  if (
+    !table ||
+    !Array.isArray(table.headers) ||
+    !Array.isArray(table.rows)
+  ) {
+    return "";
+  }
+
+  const headers = table.headers.map(header =>
+    `<th scope="col">${renderParagraph(header)}</th>`
+  ).join("");
+
+  const rows = table.rows.map(row => `
+    <tr>
+      ${row.map((cell, index) => {
+        const value = String(cell ?? "");
+        const status = value.toLowerCase().trim();
+
+        const cellClass = [
+          "very common",
+          "common",
+          "uncommon",
+          "rare",
+          "very rare"
+        ].includes(status)
+          ? status.replace(/\s+/g, "-")
+          : "";
+
+        return index === 0
+          ? `<th scope="row">${renderParagraph(value)}</th>`
+          : `<td class="${cellClass}">${renderParagraph(value)}</td>`;
+      }).join("")}
+    </tr>
+  `).join("");
+
+  return `
+    <div class="table-wrapper">
+      <table class="article-table">
+        <thead>
+          <tr>${headers}</tr>
+        </thead>
+        <tbody>
+          ${rows}
+        </tbody>
+      </table>
+    </div>
+  `;
+}
 
   function setView(view) {
     ["home-view", "article-view", "category-view", "search-view"].forEach(id => $(id).hidden = id !== view);
@@ -92,11 +141,24 @@
     $("article-tags").textContent = (article.tags || []).join(" · ");
 
     const sections = article.sections || [];
-    $("article-body").innerHTML = sections.map((section, index) => {
-      const headingId = `section-${index}`;
-      return `<section><h2 id="${headingId}">${escapeHTML(section.heading || "Untitled section")}</h2>
-        ${(section.paragraphs || []).map(p => `<p>${renderParagraph(p)}</p>`).join("")}</section>`;
-    }).join("") || '<p>This article has no content yet.</p>';
+
+$("article-body").innerHTML = sections.map((section, index) => {
+  const headingId = `section-${index}`;
+
+  return `
+    <section>
+      <h2 id="${headingId}">
+        ${escapeHTML(section.heading || "Untitled section")}
+      </h2>
+
+      ${(section.paragraphs || []).map(p =>
+        `<p>${renderParagraph(p)}</p>`
+      ).join("")}
+
+      ${renderTable(section.table)}
+    </section>
+  `;
+}).join("") || '<p>This article has no content yet.</p>';
 
     $("toc").innerHTML = sections.map((section, index) =>
       `<li><a href="#section-${index}">${escapeHTML(section.heading || "Untitled section")}</a></li>`
@@ -170,20 +232,32 @@ function renderCategory(name) {
   window.scrollTo(0, 0);
 }
 
+function renderSearch(query) {
+  const q = query.trim().toLowerCase();
 
+  const items = state.articles.filter(a => [
+    a.title,
+    a.category,
+    a.summary,
+    ...(a.tags || []),
 
-  function renderSearch(query) {
-    const q = query.trim().toLowerCase();
-    const items = state.articles.filter(a => [
-      a.title, a.category, a.summary, ...(a.tags || []),
-      ...(a.sections || []).flatMap(s => [s.heading, ...(s.paragraphs || [])])
-    ].join(" ").toLowerCase().includes(q));
-    setView("search-view");
-    $("crumb-current").textContent = "SEARCH";
-    $("search-summary").textContent = `${items.length} result${items.length === 1 ? "" : "s"} for “${query}”.`;
-    renderArticleList(items, $("search-results"));
-    window.scrollTo(0, 0);
-  }
+    ...(a.sections || []).flatMap(s => [
+      s.heading,
+      ...(s.paragraphs || []),
+      ...(s.table?.headers || []),
+      ...(s.table?.rows || []).flat()
+    ])
+
+  ].join(" ").toLowerCase().includes(q));
+
+  setView("search-view");
+  $("crumb-current").textContent = "SEARCH";
+  $("search-summary").textContent =
+    `${items.length} result${items.length === 1 ? "" : "s"} for “${query}”.`;
+
+  renderArticleList(items, $("search-results"));
+  window.scrollTo(0, 0);
+}
 
   function renderNotFound(id) {
     setView("article-view");

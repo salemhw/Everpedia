@@ -71,6 +71,50 @@
     </div>
   `;
 }
+  function renderAdvisory(advisory) {
+  if (!advisory || !Array.isArray(advisory.sections)) {
+    return "";
+  }
+
+  return `
+    <aside class="article-advisory">
+      <div class="advisory-header">
+        <span class="advisory-icon" aria-hidden="true">⚠</span>
+        <div>
+          <div class="advisory-title">
+            ${renderParagraph(advisory.title || "Travel Advisory")}
+          </div>
+          <div class="advisory-subtitle">
+            ${renderParagraph(advisory.subtitle || "")}
+          </div>
+        </div>
+      </div>
+
+      <div class="advisory-content">
+        ${advisory.intro ? `
+          <p>${renderParagraph(advisory.intro)}</p>
+        ` : ""}
+
+        ${advisory.sections.map(section => `
+          <div class="advisory-section">
+            <h3>${renderParagraph(section.heading || "")}</h3>
+            <ul>
+              ${(section.items || []).map(item => `
+                <li>${renderParagraph(item)}</li>
+              `).join("")}
+            </ul>
+          </div>
+        `).join("")}
+      </div>
+
+      ${advisory.footer ? `
+        <div class="advisory-footer">
+          ${renderParagraph(advisory.footer)}
+        </div>
+      ` : ""}
+    </aside>
+  `;
+}
 
   function setView(view) {
     ["home-view", "article-view", "category-view", "search-view"].forEach(id => $(id).hidden = id !== view);
@@ -156,6 +200,7 @@ $("article-body").innerHTML = sections.map((section, index) => {
       ).join("")}
 
       ${renderTable(section.table)}
+      ${renderAdvisory(section.advisory)}
     </section>
   `;
 }).join("") || '<p>This article has no content yet.</p>';
@@ -242,11 +287,19 @@ function renderSearch(query) {
     ...(a.tags || []),
 
     ...(a.sections || []).flatMap(s => [
-      s.heading,
-      ...(s.paragraphs || []),
-      ...(s.table?.headers || []),
-      ...(s.table?.rows || []).flat()
-    ])
+  s.heading,
+  ...(s.paragraphs || []),
+  ...(s.table?.headers || []),
+  ...(s.table?.rows || []).flat(),
+  s.advisory?.title || "",
+  s.advisory?.subtitle || "",
+  s.advisory?.intro || "",
+  ...(s.advisory?.sections || []).flatMap(group => [
+    group.heading || "",
+    ...(group.items || [])
+  ]),
+  s.advisory?.footer || ""
+])
 
   ].join(" ").toLowerCase().includes(q));
 

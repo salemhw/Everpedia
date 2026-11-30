@@ -557,11 +557,20 @@
           "The Unknown has inspired countless theories and stories. Some believe that other continents and civilizations exist beyond the fog, while others consider it the natural boundary of the world.",
           "Without reliable accounts from beyond the fog, these possibilities remain speculation. The Unknown is one of the greatest unanswered questions in Everwyn's history."
         ]
-      }
+      },
+      {
+  "heading": "The Lost Expeditions",
+  "paragraphs": [
+    "Throughout recorded history, numerous expeditions have ventured into the fog in search of distant lands. None have been documented returning to the continent.",
+    "These expeditions have employed various navigational, technological, and magical methods, none of which have produced independently verified information concerning what exists beyond the fog.",
+    "For further information on documented expeditions and historical methods of exploration, see [[the-lost-expeditions]]."
+  ]
+}
     ],
     "related": [
       "everwyn",
-      "biomes"
+      "biomes",
+      "the-lost-expeditions"
     ]
   },
   {

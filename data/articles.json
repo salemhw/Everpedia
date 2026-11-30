@@ -753,6 +753,164 @@
   "related": ["the-first-reign", "age-of-fracture", "age-of-seven-crowns"]
   },
   {
+  "id": "the-lost-expeditions",
+  "title": "The Lost Expeditions",
+  "category": "History",
+  "tags": [
+    "history",
+    "exploration",
+    "expeditions",
+    "the unknown",
+    "fog",
+    "navigation",
+    "maritime",
+    "research",
+    "mystery"
+  ],
+  "summary": "An overview of historical attempts to explore beyond the known boundaries of Everwyn.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "The Lost Expeditions collectively refer to documented attempts to navigate beyond the visible seas surrounding Everwyn and enter the expanse of fog known as [[the-unknown]].",
+        "Throughout recorded history, merchants, explorers, scholars, private organizations, and regional governments have sponsored expeditions to investigate the possibility of territories beyond Everwyn.",
+        "No vessel documented entering the Unknown has returned. The fate of these expeditions and their participants remains undetermined."
+      ]
+    },
+    {
+      "heading": "Historical Expeditions",
+      "paragraphs": [
+        "Historical records describe numerous attempts to explore the Unknown. The objectives, methods, and resources available to these expeditions have varied considerably throughout history.",
+        "The historical documentation surrounding these expeditions varies considerably. In several instances, surviving records consist primarily of departure manifests, financial documents, correspondence, and accounts from individuals who witnessed their departure."
+      ],
+      "table": {
+        "headers": [
+          "Expedition",
+          "Historical Period",
+          "Description"
+        ],
+        "rows": [
+          [
+            "The Royal Expedition",
+            "[[the-first-reign]]",
+            "An early recorded expedition commissioned by the First King to investigate the boundaries of his kingdom."
+          ],
+          [
+            "The Western Fleet",
+            "[[age-of-seven-crowns]]",
+            "A privately funded fleet seeking new territories and commercial opportunities beyond Everwyn."
+          ],
+          [
+            "The Lantern Expedition",
+            "[[age-of-seven-crowns]]",
+            "An expedition utilizing illuminated navigational markers and interconnected vessels to maintain orientation within the fog."
+          ],
+          [
+            "The Horizon Project",
+            "[[age-of-embers]]",
+            "A collaborative scientific expedition employing specialized magical and navigational instruments."
+          ],
+          [
+            "The Silver Passage",
+            "[[age-of-embers]]",
+            "An expedition utilizing experimental long-distance communication devices to maintain contact with the mainland."
+          ],
+          [
+            "The Meridian Expedition",
+            "[[age-of-embers]]",
+            "A privately sponsored expedition whose surviving administrative records remain incomplete."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Methods of Exploration",
+      "paragraphs": [
+        "Over the centuries, numerous methods have been developed to address the difficulties associated with navigating the Unknown.",
+        "None of these methods has produced independently verified information concerning what exists beyond the Unknown."
+      ],
+      "table": {
+        "headers": [
+          "Method",
+          "Intended Purpose"
+        ],
+        "rows": [
+          [
+            "Conventional Navigation",
+            "Utilization of compasses, celestial observations, and maritime charts."
+          ],
+          [
+            "Tethered Vessels",
+            "Maintenance of a physical connection between exploratory vessels and ships stationed outside the fog."
+          ],
+          [
+            "Illuminated Markers",
+            "Establishment of a visible route through the fog using conventional and enchanted light sources."
+          ],
+          [
+            "Magical Tracking",
+            "Monitoring the location and movement of vessels through enchanted objects."
+          ],
+          [
+            "Remote Observation",
+            "Investigation of the fog using familiars, constructs, and other remotely directed entities."
+          ],
+          [
+            "Long-Distance Communication",
+            "Maintenance of contact between expedition participants and observers stationed within known waters."
+          ],
+          [
+            "Aerial Exploration",
+            "Investigation of whether the fog could be traversed or circumvented at higher elevations."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Historical Documentation",
+      "paragraphs": [
+        "Records concerning the Lost Expeditions are distributed among regional archives, maritime institutions, academic organizations, and private collections.",
+        "The completeness of these records varies. Some expeditions are extensively documented, while others are known only through brief historical references.",
+        "Surviving materials may include:",
+        "- Expedition manifests and passenger records.",
+        "- Personal correspondence and journals written before departure.",
+        "- Experimental equipment designs.",
+        "- Navigational charts and proposed routes.",
+        "- Observations recorded by mainland personnel.",
+        "- Financial records and sponsorship agreements.",
+        "The absence of returning participants has considerably limited the historical reconstruction of these expeditions."
+      ]
+    },
+    {
+      "heading": "Contemporary Exploration",
+      "paragraphs": [
+        "Advancements in magical research, engineering, and navigational technology have periodically renewed interest in exploring the Unknown.",
+        "Nevertheless, the considerable financial costs and historical disappearance of expedition participants have discouraged large-scale exploration. Most contemporary research is conducted from within established maritime boundaries.",
+        "Public opinion concerning further expeditions remains divided. Proponents regard exploration as necessary for the advancement of geographical and scientific knowledge, while opponents question the justification of risking additional lives without evidence that previous obstacles can be overcome."
+      ]
+    },
+    {
+      "heading": "Unresolved Questions",
+      "paragraphs": [
+        "Despite centuries of investigation, several fundamental questions remain unanswered:",
+        "- What lies beyond the fog?",
+        "- Does the Unknown possess a measurable geographical boundary?",
+        "- Why have no vessels returned?",
+        "- Can the fog be traversed through magical or alternative means?",
+        "- Have any expedition participants survived beyond the known world?",
+        "No prevailing explanation has received sufficient evidence to establish scientific consensus."
+      ]
+    }
+  ],
+  "related": [
+    "the-unknown",
+    "everwyn",
+    "the-first-reign",
+    "age-of-seven-crowns",
+    "age-of-embers"
+  ]
+},
+  {
   "id": "the-seven-old-powers",
   "title": "The Seven Old Powers",
   "category": "Mythology",
@@ -953,7 +1111,7 @@
         ]
       }
     ],
-    "related": ["morrigan", "thalen", "cova", "ordan", "aisla", "the-last-king"]
+    "related": ["morrigan", "thalen", "cova", "ordan", "aisla", "the-last-king", "the-seven-old-powers"]
   },
   {
     "id": "morrigan",
@@ -994,7 +1152,7 @@
         ]
       }
     ],
-    "related": ["aurelia", "thalen", "cova", "ordan", "aisla", "the-last-king"]
+    "related": ["aurelia", "thalen", "cova", "ordan", "aisla", "the-last-king", "the-seven-old-powers"]
   },
   {
     "id": "thalen",
@@ -1034,7 +1192,7 @@
         ]
       }
     ],
-    "related": ["aurelia", "morrigan", "cova", "ordan", "aisla", "the-last-king"]
+    "related": ["aurelia", "morrigan", "cova", "ordan", "aisla", "the-last-king", "the-seven-old-powers"]
   },
   {
     "id": "cova",
@@ -1073,7 +1231,7 @@
         ]
       }
     ],
-    "related": ["aurelia", "morrigan", "thalen", "ordan", "aisla", "the-last-king"]
+    "related": ["aurelia", "morrigan", "thalen", "ordan", "aisla", "the-last-king", "the-seven-old-powers"]
   },
   {
     "id": "ordan",
@@ -1113,7 +1271,7 @@
         ]
       }
     ],
-    "related": ["aurelia", "morrigan", "thalen", "cova", "aisla", "the-last-king"]
+    "related": ["aurelia", "morrigan", "thalen", "cova", "aisla", "the-last-king", "the-seven-old-powers"]
   },
   {
     "id": "aisla",
@@ -1152,7 +1310,7 @@
         ]
       }
     ],
-    "related": ["aurelia", "morrigan", "thalen", "cova", "ordan", "the-last-king"]
+    "related": ["aurelia", "morrigan", "thalen", "cova", "ordan", "the-last-king", "the-seven-old-powers"]
   },
   {
     "id": "the-last-king",
@@ -1193,7 +1351,7 @@
         ]
       }
     ],
-    "related": ["aurelia", "morrigan", "thalen", "cova", "ordan", "aisla"]
+    "related": ["aurelia", "morrigan", "thalen", "cova", "ordan", "aisla", "the-seven-old-powers"]
   },
   {
   "id": "the-grand-academy",

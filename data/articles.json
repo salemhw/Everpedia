@@ -1446,6 +1446,132 @@
   ]
 },
   {
+  "id": "languages-of-everwyn",
+  "title": "Languages of Everwyn",
+  "category": "Culture and Society",
+  "tags": [
+    "languages",
+    "linguistics",
+    "common",
+    "dialects",
+    "communication",
+    "culture",
+    "population"
+  ],
+  "summary": "An overview of the languages spoken throughout Everwyn.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "Everwyn possesses a diverse linguistic landscape reflecting the continent's history, population, and cultural development.",
+        "Common is the most widely spoken language throughout the Seven Regions and serves as the primary language of interregional communication, commerce, diplomacy, and education.",
+        "Numerous other languages remain in use throughout Everwyn. Although many are historically associated with particular species or communities, linguistic proficiency is not determined by biological ancestry. Individuals frequently acquire languages through upbringing, education, migration, and professional experience."
+      ]
+    },
+    {
+      "heading": "Regional Distribution",
+      "paragraphs": [
+        "The following table illustrates the relative prevalence of languages throughout the Seven Regions. These classifications represent general usage rather than precise figures concerning linguistic proficiency."
+      ],
+      "table": {
+        "headers": [
+          "Language",
+          "[[argentum]]",
+          "[[aurun]]",
+          "[[cupri]]",
+          "[[galena]]",
+          "[[ferron]]",
+          "[[mercurium]]",
+          "[[plata]]"
+        ],
+        "rows": [
+          ["Common", "Very Common", "Very Common", "Very Common", "Very Common", "Very Common", "Very Common", "Very Common"],
+          ["Elvish", "Common", "Uncommon", "Common", "Very Common", "Rare", "Very Common", "Common"],
+          ["Dwarvish", "Common", "Uncommon", "Uncommon", "Uncommon", "Very Common", "Common", "Rare"],
+          ["Halfling", "Very Common", "Uncommon", "Common", "Common", "Rare", "Rare", "Common"],
+          ["Gnomish", "Uncommon", "Common", "Uncommon", "Rare", "Uncommon", "Common", "Uncommon"],
+          ["Orcish", "Uncommon", "Uncommon", "Rare", "Common", "Common", "Uncommon", "Rare"],
+          ["Draconic", "Rare", "Common", "Rare", "Uncommon", "Common", "Uncommon", "Common"],
+          ["Goblin", "Uncommon", "Uncommon", "Uncommon", "Common", "Uncommon", "Common", "Uncommon"],
+          ["Giant", "Rare", "Rare", "Rare", "Uncommon", "Very Common", "Common", "Rare"],
+          ["Sylvan", "Uncommon", "Rare", "Uncommon", "Very Common", "Rare", "Uncommon", "Common"],
+          ["Infernal", "Uncommon", "Common", "Uncommon", "Rare", "Rare", "Uncommon", "Very Common"],
+          ["Aquan", "Rare", "Rare", "Very Common", "Rare", "Very Rare", "Rare", "Common"],
+          ["Auran", "Rare", "Uncommon", "Uncommon", "Rare", "Common", "Common", "Common"],
+          ["Terran", "Uncommon", "Uncommon", "Rare", "Common", "Common", "Uncommon", "Uncommon"],
+          ["Ignan", "Rare", "Common", "Rare", "Rare", "Uncommon", "Very Rare", "Common"],
+          ["Celestial", "Very Rare", "Very Rare", "Very Rare", "Very Rare", "Rare", "Very Rare", "Very Rare"],
+          ["Undercommon", "Rare", "Rare", "Rare", "Uncommon", "Common", "Uncommon", "Rare"],
+          ["Abyssal", "Very Rare", "Very Rare", "Very Rare", "Very Rare", "Very Rare", "Very Rare", "Rare"],
+          ["Other Languages", "Rare", "Rare", "Uncommon", "Rare", "Rare", "Rare", "Common"]
+        ]
+      }
+    },
+    {
+      "heading": "Common",
+      "paragraphs": [
+        "Common is the principal language of communication throughout Everwyn. Its widespread adoption is generally attributed to the establishment of the unified Kingdom of Everwyn during [[the-first-reign]], when standardized administrative and commercial practices were introduced throughout the continent.",
+        "Following the dissolution of the kingdom, Common remained in widespread use due to continued commerce, migration, and diplomatic relations between the Seven Regions.",
+        "Regional variations in pronunciation, vocabulary, and expression have developed over time. However, these variations generally remain mutually intelligible."
+      ]
+    },
+    {
+      "heading": "Regional Dialects",
+      "paragraphs": [
+        "Each of the Seven Regions possesses distinctive linguistic characteristics influenced by its history, cultural traditions, and population.",
+        "Regional dialects are generally considered variations of Common rather than independent languages."
+      ],
+      "table": {
+        "headers": [
+          "Region",
+          "Linguistic Characteristics"
+        ],
+        "rows": [
+          [
+            "[[argentum]]",
+            "Strong preservation of traditional vocabulary and formal expressions."
+          ],
+          [
+            "[[aurun]]",
+            "Extensive scholarly, mathematical, and academic terminology."
+          ],
+          [
+            "[[cupri]]",
+            "Numerous borrowed expressions originating from maritime communities and commercial exchange."
+          ],
+          [
+            "[[galena]]",
+            "Considerable variation between local communities, with a strong tradition of oral storytelling."
+          ],
+          [
+            "[[ferron]]",
+            "Specialized vocabulary associated with craftsmanship, mining, engineering, and industry."
+          ],
+          [
+            "[[mercurium]]",
+            "Extensive scientific and magical terminology, particularly within academic communities."
+          ],
+          [
+            "[[plata]]",
+            "Considerable linguistic diversity and frequent borrowing between languages."
+          ]
+        ]
+      }
+    }
+  ],
+  "related": [
+    "peoples-of-everwyn",
+    "everwyn",
+    "argentum",
+    "aurun",
+    "cupri",
+    "galena",
+    "ferron",
+    "mercurium",
+    "plata"
+  ]
+},
+  {
   "id": "peoples-of-everwyn",
   "title": "Peoples of Everwyn",
   "category": "Culture and Society",

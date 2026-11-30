@@ -753,6 +753,170 @@
   "related": ["the-first-reign", "age-of-fracture", "age-of-seven-crowns"]
   },
   {
+  "id": "the-seven-old-powers",
+  "title": "The Seven Old Powers",
+  "category": "Mythology",
+  "tags": [
+    "mythology",
+    "pantheon",
+    "old powers",
+    "deities",
+    "religion",
+    "faith",
+    "folklore",
+    "creation",
+    "culture",
+    "divine order"
+  ],
+  "summary": "An overview of Everwyn's traditional pantheon, its mythological origins, relationships, and influence on contemporary society.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "The Seven Old Powers are a collection of mythological deities originating from the religious and folkloric traditions of Everwyn.",
+        "Although the Seven Old Powers constitute the only widely recognized pantheon in Everwyn, organized religious practice is relatively uncommon. Knowledge of the deities is primarily maintained through folklore, literature, artistic representations, seasonal celebrations, and inherited cultural traditions.",
+        "The existence of the Old Powers has never been conclusively established. Belief in their existence and influence remains a matter of personal faith rather than historical or scientific consensus."
+      ]
+    },
+    {
+      "heading": "Mythological Origins",
+      "paragraphs": [
+        "The origins of the Seven Old Powers are uncertain. Their earliest surviving accounts appear in traditional stories, religious texts, and oral histories.",
+        "According to one prominent creation tradition, the Old Powers emerged alongside the fundamental principles of existence. Rather than being created by a singular entity, each deity is believed to embody a different aspect of the world.",
+        "These accounts are not universally accepted, even among religious practitioners. Variations exist throughout the Seven Regions, and no definitive chronology of the pantheon's origins has been established."
+      ],
+      "table": {
+        "headers": [
+          "Deity",
+          "Mythological Origin"
+        ],
+        "rows": [
+          [
+            "[[aurelia]]",
+            "Emerged with the first beginning, bringing creation and the possibility of life."
+          ],
+          [
+            "[[morrigan]]",
+            "Emerged with the first death, establishing the passage between life and what follows it."
+          ],
+          [
+            "[[thalen]]",
+            "Emerged as the natural world began to grow and change."
+          ],
+          [
+            "[[cova]]",
+            "Emerged when existence first became subject to chance and uncertainty."
+          ],
+          [
+            "[[ordan]]",
+            "Emerged with the first promise, establishing the principles of obligation and responsibility."
+          ],
+          [
+            "[[aisla]]",
+            "Emerged with the first dream, representing imagination and unrealized possibilities."
+          ],
+          [
+            "[[the-last-king]]",
+            "Is said to have existed alongside the first beginning, embodying the inevitability of its conclusion."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Relationships Between the Old Powers",
+      "paragraphs": [
+        "Traditional accounts generally portray the Old Powers as independent entities whose responsibilities occasionally overlap or conflict. The pantheon does not possess a universally recognized hierarchy, and no individual deity is consistently identified as its ruler.",
+        "Relationships between the deities frequently serve as allegorical representations of opposing or complementary principles.",
+        "Accounts of direct interactions between the Old Powers vary considerably. Stories depicting friendships, disagreements, and cooperation are generally understood as mythological narratives rather than records of historical events.",
+        "No consistent familial relationships between the deities have been established."
+      ],
+      "table": {
+        "headers": [
+          "Deities",
+          "Traditional Relationship"
+        ],
+        "rows": [
+          [
+            "[[aurelia]] and [[morrigan]]",
+            "Complementary figures representing birth, life, death, and remembrance."
+          ],
+          [
+            "[[aurelia]] and [[the-last-king]]",
+            "Philosophical opposites representing beginnings and endings."
+          ],
+          [
+            "[[aurelia]] and [[thalen]]",
+            "Associated through creation, growth, renewal, and the preservation of life."
+          ],
+          [
+            "[[morrigan]] and [[the-last-king]]",
+            "Closely associated but distinct; Morrigan oversees the passage of the dead, while the Last King represents finality itself."
+          ],
+          [
+            "[[cova]] and [[ordan]]",
+            "Frequently portrayed in disagreement over chance, responsibility, and the consequences of individual choices."
+          ],
+          [
+            "[[cova]] and [[aisla]]",
+            "Associated through uncertainty, possibility, and unexpected outcomes."
+          ],
+          [
+            "[[thalen]] and [[ordan]]",
+            "Occasionally portrayed in conflict over the relationship between natural processes and established order."
+          ],
+          [
+            "[[aisla]] and [[the-last-king]]",
+            "Represent contrasting concepts of unrealized possibilities and definitive conclusions."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Religious Belief and Practice",
+      "paragraphs": [
+        "Religious participation in contemporary Everwyn is generally limited. Most inhabitants do not regularly attend religious services, observe formal religious obligations, or dedicate themselves to a particular deity.",
+        "Nevertheless, customs associated with the Old Powers remain present in everyday life. A traveler may leave a coin at a shrine dedicated to [[cova]], a family may observe funeral traditions associated with [[morrigan]], or a community may celebrate a seasonal festival honoring [[thalen]] without necessarily believing in the literal existence of these figures.",
+        "Such practices are frequently regarded as expressions of cultural heritage, personal sentiment, or superstition rather than declarations of religious faith.",
+        "Individuals who maintain religious beliefs may acknowledge the entire pantheon while expressing a particular affinity for one or more of the Old Powers. Exclusive devotion to a single deity is not a general requirement of religious practice."
+      ]
+    },
+    {
+      "heading": "Religion and Magic",
+      "paragraphs": [
+        "Religious belief is generally considered distinct from the study and application of magic.",
+        "Magic is an observable phenomenon subject to academic investigation, experimentation, and practical application. Its existence is not generally regarded as evidence supporting the existence of the Old Powers.",
+        "Although certain religious practitioners attribute magical abilities, unusual occurrences, or personal experiences to divine intervention, these interpretations remain matters of faith.",
+        "The existence of healing magic, prophetic visions, and other extraordinary phenomena has not established a verifiable connection between such phenomena and the pantheon."
+      ]
+    },
+    {
+      "heading": "The Divine Order",
+      "paragraphs": [
+        "The Divine Order is an organization dedicated to the preservation of religious traditions concerning the Seven Old Powers.",
+        "Its members maintain religious texts, interpret mythological accounts, and communicate what they believe to be the intentions or teachings of the deities. Some members claim to receive direct communication from the Old Powers, while others rely on the interpretation of dreams, symbols, historical writings, and unusual occurrences.",
+        "These claims have not received widespread acceptance outside the organization. The Divine Order possesses limited influence over contemporary public affairs, and its interpretations are generally regarded as religious opinions rather than authoritative statements."
+      ]
+    },
+    {
+      "heading": "Cultural Significance",
+      "paragraphs": [
+        "Despite the relatively limited prevalence of religious belief, the Seven Old Powers remain recognizable figures throughout Everwyn.",
+        "Their imagery appears in architecture, literature, theatrical performances, traditional expressions, public monuments, and ceremonial practices. References to the deities are often understood regardless of an individual's religious beliefs.",
+        "The continued presence of the pantheon in contemporary culture is generally attributed to the preservation of historical traditions rather than widespread religious devotion."
+      ]
+    }
+  ],
+  "related": [
+    "aurelia",
+    "morrigan",
+    "thalen",
+    "cova",
+    "ordan",
+    "aisla",
+    "the-last-king"
+  ]
+},
+  {
     "id": "aurelia",
     "title": "Aurelia",
     "category": "Mythology",

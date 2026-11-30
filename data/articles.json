@@ -1202,5 +1202,213 @@
     "mercurium",
     "plata"
   ]
+},
+{
+  "id": "common-dangers-and-creatures",
+  "title": "Common Dangers and Creatures",
+  "category": "The World",
+  "tags": [
+    "creatures",
+    "wildlife",
+    "monsters",
+    "dangers",
+    "hazards",
+    "travel",
+    "safety",
+    "magic",
+    "adventuring"
+  ],
+  "summary": "An overview of hazardous wildlife, magical creatures, environmental dangers, and other threats encountered throughout Everwyn.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "Everwyn is inhabited by a diverse range of creatures, many of which possess unusual biological characteristics or innate magical abilities. Although most wildlife poses little threat to established settlements, certain creatures present considerable risks to travelers, rural communities, and individuals operating beyond populated areas.",
+        "The prevalence of dangerous creatures varies according to climate, geography, and environmental conditions. Encounters are generally more frequent in isolated wilderness, abandoned structures, underground environments, and remote territories."
+      ]
+    },
+    {
+      "heading": "Classification of Dangerous Creatures",
+      "paragraphs": [
+        "Dangerous creatures are generally classified according to their biological characteristics, origins, and behavior.",
+        "Classification alone does not determine whether a creature is hostile. Several classifications encompass creatures capable of complex reasoning, communication, and independent social organization."
+      ],
+      "table": {
+        "headers": [
+          "Classification",
+          "Description",
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Beasts",
+            "Naturally occurring wildlife.",
+            "Wolves, bears, giant spiders"
+          ],
+          [
+            "Monstrosities",
+            "Creatures possessing unusual biological or magical characteristics.",
+            "Owlbears, basilisks, manticores"
+          ],
+          [
+            "Elementals",
+            "Entities composed primarily of elemental matter or energy.",
+            "Mephits, elemental spirits"
+          ],
+          [
+            "Undead",
+            "Creatures exhibiting continued activity following biological death.",
+            "Skeletons, zombies, ghosts"
+          ],
+          [
+            "Constructs",
+            "Artificially created entities animated through magical or mechanical processes.",
+            "Golems, animated armor"
+          ],
+          [
+            "Oozes",
+            "Amorphous organisms capable of consuming or dissolving organic and inorganic matter.",
+            "Gelatinous cubes, gray oozes"
+          ],
+          [
+            "Plants",
+            "Mobile or otherwise hazardous botanical organisms.",
+            "Blights, shambling mounds"
+          ],
+          [
+            "Dragons",
+            "Reptilian creatures frequently possessing significant magical abilities.",
+            "Wyverns, dragons"
+          ],
+          [
+            "Aberrations",
+            "Entities whose biological characteristics remain poorly understood.",
+            "Gibbering mouthers, grells"
+          ],
+          [
+            "Fey",
+            "Creatures traditionally associated with unusual magical phenomena.",
+            "Hags, quicklings"
+          ],
+          [
+            "Fiends",
+            "Creatures traditionally associated with hostile extraplanar phenomena.",
+            "Imps, demons, devils"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Regional Distribution",
+      "paragraphs": [
+        "The types of dangers encountered throughout Everwyn differ considerably between the Seven Regions.",
+        "These distributions are not exclusive. Many creatures inhabit multiple regions, particularly where similar environmental conditions exist."
+      ],
+      "table": {
+        "headers": [
+          "Region",
+          "Commonly Encountered Threats",
+          "Environmental Hazards"
+        ],
+        "rows": [
+          [
+            "[[argentum]]",
+            "Wolves, giant spiders, owlbears, animated objects",
+            "Dense woodland, flooding"
+          ],
+          [
+            "[[aurun]]",
+            "Giant scorpions, giant snakes, basilisks, mephits",
+            "Extreme heat, sandstorms, dehydration"
+          ],
+          [
+            "[[cupri]]",
+            "Giant crabs, giant octopuses, sea serpents, aquatic monstrosities",
+            "Maritime storms, strong currents, flooding"
+          ],
+          [
+            "[[galena]]",
+            "Owlbears, giant insects, blights, shambling mounds",
+            "Dense vegetation, poisonous plants, wetlands"
+          ],
+          [
+            "[[ferron]]",
+            "Trolls, wyverns, cave creatures, earth elementals",
+            "Avalanches, rockslides, unstable cave systems"
+          ],
+          [
+            "[[mercurium]]",
+            "Winter wolves, yetis, ice mephits, frost elementals",
+            "Blizzards, extreme cold, unstable ice"
+          ],
+          [
+            "[[plata]]",
+            "Giant snakes, manticores, giant insects, coastal creatures",
+            "Tropical storms, flooding, extreme heat"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Magical Phenomena",
+      "paragraphs": [
+        "Certain dangers throughout Everwyn are associated with magical phenomena rather than conventional wildlife.",
+        "Uncontrolled magical reactions, improperly maintained enchantments, damaged constructs, and residual magical energy may produce hazardous conditions. Such occurrences are particularly associated with abandoned research facilities, historical ruins, and locations containing unusually concentrated magical activity.",
+        "The origins and behavior of certain magical creatures remain subjects of scientific and academic inquiry."
+      ]
+    },
+    {
+      "heading": "Travel and Safety Advisory",
+      "paragraphs": [],
+      "advisory": {
+        "title": "General Travel Advisory",
+        "subtitle": "Applicable throughout the Seven Regions of Everwyn",
+        "intro": "Travelers are advised to familiarize themselves with local conditions, regional regulations, and potential hazards before undertaking journeys beyond established settlements.",
+        "sections": [
+          {
+            "heading": "Criminal Activity",
+            "items": [
+              "Exercise caution when traveling along isolated roads and commercial routes.",
+              "Remain aware of reported banditry, piracy, theft, and unauthorized magical activity.",
+              "Consult local authorities regarding recent incidents and known areas of criminal activity.",
+              "Consider employing escorts when transporting valuable goods."
+            ]
+          },
+          {
+            "heading": "Ruins and Abandoned Structures",
+            "items": [
+              "Avoid entering unsurveyed ruins, abandoned mines, and deteriorating structures without adequate preparation.",
+              "Do not activate unidentified magical mechanisms or disturb unfamiliar artifacts.",
+              "Be aware of structural instability, hazardous wildlife, and residual magical activity.",
+              "Observe regional restrictions concerning protected historical sites and restricted properties."
+            ]
+          },
+          {
+            "heading": "General Public Safety",
+            "items": [
+              "Utilize established roads and recognized trade routes whenever possible.",
+              "Carry provisions and equipment appropriate to local environmental conditions.",
+              "Avoid approaching unfamiliar or potentially hostile creatures.",
+              "Inform a reliable individual of intended travel routes and expected arrival dates.",
+              "Report dangerous creatures, unusual magical phenomena, and significant hazards to local authorities."
+            ]
+          }
+        ],
+        "footer": "Travel conditions and applicable regulations vary between regions. Individuals are encouraged to consult local authorities for current information before departure."
+      }
+    }
+  ],
+  "related": [
+    "everwyn",
+    "biomes",
+    "peoples-of-everwyn",
+    "argentum",
+    "aurun",
+    "cupri",
+    "galena",
+    "ferron",
+    "mercurium",
+    "plata"
+  ]
 }
 ]

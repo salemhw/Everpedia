@@ -1156,26 +1156,29 @@
           "[[plata]]"
         ],
         "rows": [
-          ["Human", "Very Common", "Very Common", "Very Common", "Very Common", "Very Common", "Very Common", "Uncommon"],
-          ["Elf", "Common", "Uncommon", "Common", "Very Common", "Rare", "Very Common", "Common"],
-          ["Dwarf", "Common", "Uncommon", "Uncommon", "Uncommon", "Very Common", "Common", "Rare"],
-          ["Halfling", "Very Common", "Uncommon", "Common", "Common", "Rare", "Rare", "Common"],
-          ["Gnome", "Uncommon", "Common", "Uncommon", "Rare", "Uncommon", "Common", "Uncommon"],
-          ["Orc", "Uncommon", "Uncommon", "Rare", "Common", "Common", "Uncommon", "Rare"],
-          ["Dragonborn", "Rare", "Uncommon", "Rare", "Uncommon", "Common", "Rare", "Common"],
-          ["Tiefling", "Uncommon", "Common", "Uncommon", "Rare", "Rare", "Uncommon", "Very Common"],
-          ["Harengon", "Common", "Rare", "Uncommon", "Common", "Rare", "Rare", "Common"],
-          ["Tabaxi", "Rare", "Uncommon", "Common", "Uncommon", "Rare", "Rare", "Very Common"],
-          ["Goblin", "Uncommon", "Uncommon", "Uncommon", "Common", "Uncommon", "Common", "Uncommon"],
-          ["Goliath", "Rare", "Rare", "Rare", "Uncommon", "Very Common", "Common", "Rare"],
-          ["Firbolg", "Uncommon", "Rare", "Uncommon", "Common", "Rare", "Rare", "Common"],
-          ["Aasimar", "Rare", "Rare", "Rare", "Rare", "Uncommon", "Rare", "Rare"],
-          ["Changeling", "Very Rare", "Very Rare", "Very Rare", "Very Rare", "Very Rare", "Very Rare", "Very Rare"],
-          ["Triton", "Rare", "Rare", "Common", "Rare", "Very Rare", "Rare", "Common"],
-          ["Sea Elf", "Rare", "Rare", "Common", "Rare", "Very Rare", "Rare", "Common"],
-          ["Water Genasi", "Rare", "Rare", "Common", "Rare", "Very Rare", "Rare", "Common"],
-          ["Locathah", "Very Rare", "Very Rare", "Common", "Rare", "Very Rare", "Very Rare", "Uncommon"],
-          ["Other Species", "Rare", "Rare", "Uncommon", "Rare", "Rare", "Rare", "Common"]
+        ["Human", "Very Common", "Very Common", "Very Common", "Very Common", "Very Common", "Very Common", "Uncommon"],
+        ["Elf", "Common", "Uncommon", "Common", "Very Common", "Rare", "Very Common", "Common"],
+        ["Dwarf", "Common", "Uncommon", "Uncommon", "Uncommon", "Very Common", "Common", "Rare"],
+        ["Halfling", "Very Common", "Uncommon", "Common", "Common", "Rare", "Rare", "Common"],
+        ["Gnome", "Uncommon", "Common", "Uncommon", "Rare", "Uncommon", "Common", "Uncommon"],
+        ["Orc", "Uncommon", "Uncommon", "Rare", "Common", "Common", "Uncommon", "Rare"],
+        ["Dragonborn", "Rare", "Uncommon", "Rare", "Uncommon", "Common", "Rare", "Common"],
+        ["Tiefling", "Uncommon", "Common", "Uncommon", "Rare", "Rare", "Uncommon", "Very Common"],
+        ["Harengon", "Common", "Rare", "Uncommon", "Common", "Rare", "Rare", "Common"],
+        ["Tabaxi", "Rare", "Uncommon", "Common", "Uncommon", "Rare", "Rare", "Very Common"],
+        ["Goblin", "Uncommon", "Uncommon", "Uncommon", "Common", "Uncommon", "Common", "Uncommon"],
+        ["Goliath", "Rare", "Rare", "Rare", "Uncommon", "Very Common", "Common", "Rare"],
+        ["Firbolg", "Uncommon", "Rare", "Uncommon", "Common", "Rare", "Rare", "Common"],
+        ["Aasimar", "Rare", "Rare", "Rare", "Rare", "Uncommon", "Rare", "Rare"],
+        ["Changeling", "Very Rare", "Very Rare", "Very Rare", "Very Rare", "Very Rare", "Very Rare", "Very Rare"],
+        ["Triton", "Rare", "Rare", "Common", "Rare", "Very Rare", "Rare", "Common"],
+        ["Sea Elf", "Rare", "Rare", "Common", "Rare", "Very Rare", "Rare", "Common"],
+        ["Air Genasi", "Rare", "Uncommon", "Uncommon", "Rare", "Common", "Common", "Common"],
+        ["Earth Genasi", "Uncommon", "Uncommon", "Rare", "Common", "Common", "Uncommon", "Uncommon"],
+        ["Fire Genasi", "Rare", "Common", "Rare", "Rare", "Uncommon", "Very Rare", "Common"],
+        ["Water Genasi", "Rare", "Rare", "Common", "Rare", "Very Rare", "Rare", "Common"],
+        ["Locathah", "Very Rare", "Very Rare", "Common", "Rare", "Very Rare", "Very Rare", "Uncommon"],
+        ["Other Species", "Rare", "Rare", "Uncommon", "Rare", "Rare", "Rare", "Common"]
         ]
       }
     },
@@ -1197,8 +1200,7 @@
     "galena",
     "ferron",
     "mercurium",
-    "plata",
-    "the-grand-academy"
+    "plata"
   ]
 }
 ]
